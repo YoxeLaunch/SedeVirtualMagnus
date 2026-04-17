@@ -1,0 +1,26 @@
+{
+  "hall_central": {
+    "nombre": "Ala de Finanzas Magnus",
+    "descripcion": "Centro de control de activos y análisis de mercado en tiempo real.",
+    "portales": [
+      {
+        "id": "back-to-hall",
+        "nombre": "Regresar al Hall",
+        "estado": "Enlace Estable",
+        "enlace": "index.html",
+        "posicion": [0, 0, 15],
+        "color_tema": "#ffffff"
+      }
+    ],
+    "dimensiones": {
+      "ancho": 30,
+      "profundidad": 30,
+      "alto": 15
+    },
+    "iluminacion": {
+      "ambiente": "#1a1a2a",
+      "direccional": "#ffd700"
+    },
+    "especial": "finanzas_layout"
+  }
+}

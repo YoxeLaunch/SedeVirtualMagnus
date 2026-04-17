@@ -1,0 +1,41 @@
+{
+  "hall_central": {
+    "nombre": "Hall Central",
+    "descripcion": "Punto de entrada a la Sede Virtual. Conecta con las tres alas principales.",
+    "portales": [
+      {
+        "id": "portal-magnus",
+        "nombre": "Finanzas Magnus",
+        "estado": "Activo",
+        "enlace": "/finanzas",
+        "posicion": [-8, 0, 4],
+        "color_tema": "#7a6caa"
+      },
+      {
+        "id": "portal-auditoria",
+        "nombre": "Auditoría",
+        "estado": "Operativo",
+        "enlace": "/auditoria",
+        "posicion": [0, 0, 6],
+        "color_tema": "#5a7a9a"
+      },
+      {
+        "id": "portal-tech",
+        "nombre": "Home Lab / Tech",
+        "estado": "Operativo",
+        "enlace": "/tech",
+        "posicion": [8, 0, 4],
+        "color_tema": "#5a6e5a"
+      }
+    ],
+    "dimensiones": {
+      "ancho": 40,
+      "profundidad": 40,
+      "alto": 8
+    },
+    "iluminacion": {
+      "ambiente": "#c0d0ff",
+      "direccional": "#fff5e0"
+    }
+  }
+}

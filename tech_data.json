@@ -1,0 +1,26 @@
+{
+  "hall_central": {
+    "nombre": "Home Lab / Servidores",
+    "descripcion": "Infraestructura crítica y laboratorios de experimentación digital.",
+    "portales": [
+      {
+        "id": "back-to-hall",
+        "nombre": "Regresar al Hall",
+        "estado": "Enlace Estable",
+        "enlace": "index.html",
+        "posicion": [0, 0, 15],
+        "color_tema": "#ffffff"
+      }
+    ],
+    "dimensiones": {
+      "ancho": 25,
+      "profundidad": 40,
+      "alto": 10
+    },
+    "iluminacion": {
+      "ambiente": "#001a0a",
+      "direccional": "#00ff66"
+    },
+    "especial": "tech_layout"
+  }
+}

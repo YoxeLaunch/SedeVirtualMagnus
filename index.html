@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sede Virtual | Hall Central</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- A-Frame Library -->
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+</head>
+<body>
+
+    <div id="loading" class="loading-screen">
+        <div class="loader">
+            <h2>INICIALIZANDO SEMILLA...</h2>
+            <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+    </div>
+
+    <div id="ui-overlay">
+        <div class="header">
+            <h1 id="room-name">---</h1>
+            <p id="room-desc">CONECTANDO SISTEMAS...</p>
+        </div>
+        <div class="controls-hint">
+            [WASD] MOVER | [MOUSE] MIRAR | [CLICK] INTERACTUAR
+        </div>
+    </div>
+
+    <a-scene 
+        renderer="antialias: true; colorManagement: true; exposure: 1.2;"
+        cursor="rayOrigin: mouse" 
+        raycaster="objects: .interactive">
+
+        <a-assets id="assets-container">
+            <a-mixin id="portal-base" geometry="primitive: cylinder; radius: 1; height: 0.1" material="color: #222; metalness: 0.8; roughness: 0.2"></a-mixin>
+            <a-mixin id="portal-glow" geometry="primitive: box; width: 1.2; height: 3.5; depth: 0.1" material="transparent: true; opacity: 0.3; shader: flat"></a-mixin>
+        </a-assets>
+
+        <!-- Luces -->
+        <a-entity id="lighting-container"></a-entity>
+
+        <!-- Estructura -->
+        <a-entity id="world-container">
+            <!-- El script llenará esto -->
+        </a-entity>
+
+        <!-- Cámara -->
+        <a-entity id="rig" position="0 1.6 15">
+            <a-camera look-controls="pointerLockEnabled: true" wasd-controls="acceleration: 100">
+                <a-cursor fuse="false" color="#ffffff" scale="0.5 0.5 0.5"></a-cursor>
+            </a-camera>
+        </a-entity>
+
+    </a-scene>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>

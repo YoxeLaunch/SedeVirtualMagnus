@@ -1,0 +1,26 @@
+{
+  "hall_central": {
+    "nombre": "Sala de Auditoría",
+    "descripcion": "Verificación de procesos, cumplimiento y análisis de registros.",
+    "portales": [
+      {
+        "id": "back-to-hall",
+        "nombre": "Regresar al Hall",
+        "estado": "Enlace Estable",
+        "enlace": "index.html",
+        "posicion": [0, 0, 15],
+        "color_tema": "#ffffff"
+      }
+    ],
+    "dimensiones": {
+      "ancho": 35,
+      "profundidad": 35,
+      "alto": 12
+    },
+    "iluminacion": {
+      "ambiente": "#f0f5ff",
+      "direccional": "#ffffff"
+    },
+    "especial": "auditoria_layout"
+  }
+}
